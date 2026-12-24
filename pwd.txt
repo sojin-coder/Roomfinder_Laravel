@@ -1,0 +1,13 @@
+// owner
+email: owner@roomfinder.com  pwd: password 
+email : Sreyneang@gmail.com  pwd: 123456789
+email :   pwd:
+
+// Admin
+email admin@roomfinder.com :   pwd:admin123
+email :   pwd:
+
+
+// user
+email student@roomfinder.com :   pwd: password
+email :   pwd:​
